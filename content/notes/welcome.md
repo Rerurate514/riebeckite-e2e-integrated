@@ -34,5 +34,3 @@ You can link to a folder, too: [[notes]].
 ## 更新E2E
 
 2026-11-05 integrated の自動公開を確認するための更新です。
-
-Publication timing sample 1214A.
